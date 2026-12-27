@@ -11,7 +11,7 @@ export function IncludedSection() {
     <section id="inside" className="section-inside">
       <div className="wrap inside-inner">
         <Reveal>
-          <h2 className="H section-heading">What’s included</h2>
+          <h2 className="H section-heading">What’s included in your transformation</h2>
         </Reveal>
 
         <div className="g4 stats-grid">

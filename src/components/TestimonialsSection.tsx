@@ -34,7 +34,7 @@ export function TestimonialsSection() {
     <section className="section-testimonials">
       <div className="wrap testimonials-inner">
         <Reveal className="section-head">
-          <h2 className="H testimonials-heading">Leaders who have worked with us</h2>
+          <h2 className="H testimonials-heading">Hear from leaders who have worked with us</h2>
         </Reveal>
 
         <div className="g2 testimonials-grid">

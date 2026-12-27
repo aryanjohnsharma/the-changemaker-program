@@ -25,9 +25,9 @@ export function InvitationSection() {
 
           <Reveal className="invitation-prose">
             <p className="T invitation-lead">
-              Every person carries an inherent voice that can shape the world around them. I
-              struggled to find my own, and helping others find theirs brings me real joy. If this
-              is your time, I would love to have you with us on 15 January.
+              I believe every person has an inherent voice, and that voice can impact the world. I
+              struggled to find my own, and it gives me immense joy to help others find theirs. If
+              this is your time, I would love to have you with us on 15 January.
             </p>
             {INVITATION_PARAGRAPHS.map((paragraph, idx) => (
               <p key={idx} className="T invitation-para">

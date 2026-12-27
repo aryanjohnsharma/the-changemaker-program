@@ -188,7 +188,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
               <span className="hero-accent">Create your impact.</span>
             </h1>
             <p className="T a3 hero-sub">
-              Express who you are on stages, in books, and on podcasts.
+              Express who you really are. Take your voice out into the world.
             </p>
             <div className="a4 hero-ctas">
               <a className="btn" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
@@ -198,7 +198,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
                 See the journey
               </a>
             </div>
-            <p className="T a4 hero-lead-meta">12-month program for accomplished leaders</p>
+            <p className="T a4 hero-lead-meta">A 12-month program for accomplished leaders</p>
           </div>
         </section>
 
@@ -238,8 +238,8 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
               </Reveal>
               <Reveal>
                 <p className="T idea-copy">
-                  Most programs teach what sells. We start with the soul work to heal and free your
-                  voice before bringing it to the world.
+                  Most programs only teach you what sells. We do the soul work first: we heal and
+                  free your voice, then take it out into the world.
                 </p>
               </Reveal>
               <Reveal className="idea-steps">
@@ -271,7 +271,8 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
             <Reveal className="outcomes-header">
               <h2 className="H outcomes-heading">What you walk away with</h2>
               <p className="T outcomes-sub">
-                By the end of 12 months, you leave ready to speak far beyond your business.
+                By the end of the 12 months, your voice is ready to be heard far beyond your
+                business.
               </p>
             </Reveal>
 
@@ -294,7 +295,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
             </div>
 
             <Reveal className="tl-banner">
-              <h3 className="H tl-heading">Ready to lead conversations in your space</h3>
+              <h3 className="H tl-heading">Ready to become a thought leader in your space</h3>
               <div className="g3 tl-grid">
                 {THOUGHT_LEADERSHIP_PILLARS.map((pillar) => (
                   <div key={pillar.title} className="tl-item">
@@ -332,7 +333,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
                 <h2 className="H guide-heading">Almas Virani</h2>
               </Reveal>
               <Reveal>
-                <p className="T guide-role">Author, speaker, poet, and traveller</p>
+                <p className="T guide-role">Author. Speaker. Poet. Traveller.</p>
               </Reveal>
               <div className="cr">
                 {GUIDE_CREDENTIALS.map((cred) => (
@@ -345,7 +346,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
               </div>
               <Reveal>
                 <p className="T guide-footer">
-                  Almas leads the cohort herself, joined by expert coaches for the one-to-one work.
+                  She leads the cohort herself, joined by expert coaches for the one-to-one work.
                 </p>
               </Reveal>
             </div>
@@ -376,7 +377,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
         <section className="section-experts">
           <div className="wrap experts-inner">
             <Reveal>
-              <h2 className="H experts-heading">The experts who extend your reach</h2>
+              <h2 className="H experts-heading">Meet the experts who take your journey further</h2>
             </Reveal>
             <div className="g4 experts-grid">
               {EXPERT_CARDS.map((card) => {
@@ -411,12 +412,12 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
           <div className="wrap g2 apply-inner">
             <div>
               <Reveal>
-                <h2 className="H apply-heading">Join the January 2027 cohort</h2>
+                <h2 className="H apply-heading">Join the January 2027 cohort.</h2>
               </Reveal>
               <Reveal>
                 <p className="T apply-copy">
-                  8 to 10 hand-picked leaders. Almas interviews every applicant so both sides know
-                  the program fits.
+                  8 to 10 hand-picked people. Almas personally interviews every applicant, so we are
+                  sure the program is right for you.
                 </p>
               </Reveal>
               <Reveal>
@@ -437,7 +438,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
 
               <div className="H price-row">
                 <span className="rupee">₹</span>49,167
-                <span className="T price-suffix">+ GST / month</span>
+                <span className="T price-suffix">+ GST per month</span>
               </div>
 
               <div className="investment-ledger">
@@ -446,7 +447,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
                   <span className="T investment-val">12 months</span>
                 </div>
                 <div className="investment-line">
-                  <span className="T investment-key">Total fee</span>
+                  <span className="T investment-key">Total</span>
                   <span className="T investment-val">₹5,90,000 + GST</span>
                 </div>
               </div>
@@ -464,7 +465,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
 
               <div className="T price-discount">
                 <Tag size={16} strokeWidth={2.25} aria-hidden="true" />
-                <span>Pay in full for a discount</span>
+                <span>Pay in full and get a discount</span>
               </div>
             </Reveal>
           </div>

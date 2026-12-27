@@ -25,10 +25,8 @@ export function JourneySection() {
     <section id="journey" className="section-journey">
       <div className="wrap journey-inner">
         <Reveal className="section-head">
-          <h2 className="H journey-heading">Three phases over twelve months</h2>
-          <p className="T section-note-dark">
-            Select a phase to inspect the monthly curriculum and outcome.
-          </p>
+          <h2 className="H journey-heading">Three phases. One path.</h2>
+          <p className="T section-note-dark">Click a phase to explore it ↓</p>
         </Reveal>
 
         <nav className="jump" aria-label="Jump to phase">

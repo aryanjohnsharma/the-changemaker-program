@@ -70,18 +70,18 @@ export const PHASES: PhaseItem[] = [
     months: 'Months 1–4',
     title: 'Identity Reset',
     overlayTitle: 'Freedom within',
-    subtitle: 'Stop performing for approval and speak as yourself.',
+    subtitle: 'From impressing people to expressing yourself.',
     image: phase1Mic,
     objectPosition: '50% 40%',
     imageScale: 1,
     points: [
       'Uncover the patterns that shape your results',
-      'Let go of the need to prove, perform, please, and hide',
+      'Let go of the need to prove, perform, please and hide',
       'Rewrite your inner narrative',
-      'Build lasting inner confidence',
+      'Build real inner confidence',
       'Shift your identity at the root',
     ],
-    callout: 'You lead from certainty rather than pressure.',
+    callout: 'You stop leading from pressure and start leading from certainty.',
   },
   {
     id: 'ph2',
@@ -89,13 +89,13 @@ export const PHASES: PhaseItem[] = [
     months: 'Months 5–8',
     title: 'Keynote Message',
     overlayTitle: 'Express who you are',
-    subtitle: 'Define your voice and build your own framework.',
+    subtitle: 'Find your voice. Build what is only yours.',
     image: heroSpeaker,
     objectPosition: '72% 35%',
     imageScale: 1.5,
     points: [
       'Identify your mission and purpose',
-      'Clarify your voice and core story',
+      'Discover your authentic voice and story',
       'Find the stories that reach your people',
       'Know your audience and your impact',
       'Build your own thought-leadership framework',
@@ -135,20 +135,20 @@ export const STATS: StatItem[] = [
     value: 12,
     durationMs: 1200,
     title: 'months',
-    description: 'A guided identity and voice program.',
+    description: 'A guided identity and voice journey.',
   },
   {
     value: 52,
     durationMs: 1500,
     title: 'live sessions',
-    description: '2 hours every week. You keep every recording for life.',
+    description: '2 hours every week. Recordings are yours for life.',
   },
   {
     value: 8,
     durationMs: 1100,
     title: 'one-to-one sessions with co-coaches',
     description:
-      'Choose your track: relationship, leadership communication, or storytelling coach.',
+      'A relationship, leadership communication or storytelling coach. You choose your track.',
   },
   {
     value: 4,
@@ -166,27 +166,27 @@ export interface IncludedTile {
 export const INCLUDED_TILES: IncludedTile[] = [
   {
     title: 'Led by Almas Virani',
-    description: 'Joined by specialist coaches across tracks.',
+    description: 'Joined by multiple expert coaches.',
   },
   {
-    title: 'A curated cohort',
-    description: '8 to 10 accomplished leaders, each interviewed by Almas.',
+    title: 'A high-level cohort',
+    description: '8 to 10 hand-picked leaders, each interviewed by Almas.',
   },
   {
     title: 'Personal feedback',
-    description: 'Direct coaching to apply what you learn each week.',
+    description: 'Support to implement everything you learn.',
   },
   {
     title: 'Guided audio meditations',
-    description: 'Neuroscience-based exercises for inner grounding.',
+    description: 'Neuroscience-based exercises.',
   },
   {
     title: 'Thought leadership network',
-    description: 'Peers and mentors expanding your reach.',
+    description: 'A voice expansion network around you.',
   },
   {
     title: 'Your 45-minute signature talk',
-    description: 'Structured step by step and rehearsed with feedback.',
+    description: 'A structured talk, built step by step.',
   },
 ];
 
@@ -201,50 +201,50 @@ export const OUTCOMES: OutcomeItem[] = [
     number: '01',
     title: 'A signature talk',
     description:
-      'A structured 45-minute talk built around your story and expertise, ready for any stage.',
+      'A structured 45-minute talk of your own, built around your story and expertise, ready for any stage.',
   },
   {
     number: '02',
     title: 'A message people remember',
     description:
-      'Your ideas shaped into a clear framework so people know what you stand for.',
+      'Your ideas shaped into a clear framework, so people know exactly what you stand for.',
   },
   {
     number: '03',
     title: 'Presence in any room',
     description:
-      'Boardrooms, negotiations, and stages: you hold attention without forcing authority.',
+      'Boardrooms, negotiations, stages. You command attention without forcing authority.',
   },
   {
     number: '04',
     title: 'Influence that grows your business',
     description:
-      'Stronger positioning, higher trust, and faster decisions because the right people know your name.',
+      'Stronger positioning, higher trust and faster decisions, because the right people know who you are.',
   },
   {
     number: '05',
     title: 'Relationships built on truth',
-    description: 'Your conversations move past transactions into honest connection.',
+    description: 'Your communication shifts from transactional to transformational.',
   },
   {
     number: '06',
     title: 'An identity you own',
-    description: 'Steady under pressure, clear on your purpose, and free to speak your mind.',
+    description: 'Steady under pressure, clear on your purpose, and free to express yourself fully.',
   },
 ];
 
 export const THOUGHT_LEADERSHIP_PILLARS: IncludedTile[] = [
   {
     title: 'Write your book',
-    description: 'Prepare to turn your ideas and experience into a book that carries your name.',
+    description: 'Get ready to turn your ideas and experience into a book that carries your name.',
   },
   {
     title: 'TED-style stages',
-    description: 'Step onto major stages with a rehearsed, ready-to-deliver talk.',
+    description: 'Step onto the big stages with a talk that is ready.',
   },
   {
     title: 'Large platforms',
-    description: 'Podcasts, media, and platforms that reach thousands.',
+    description: 'Podcasts, media and platforms that reach thousands.',
   },
 ];
 
@@ -272,16 +272,16 @@ export const GUIDE_CREDENTIALS: CredentialItem[] = [
   },
   {
     label: 'Speaker',
-    title: 'Keynote & media',
-    description: 'Spoken across stages and featured in the media outlets below',
+    title: 'Several stages',
+    description: 'Featured in several media houses',
   },
   {
     label: 'Works with',
     title: 'Accomplished leaders',
-    description: 'Business owners and prominent public figures',
+    description: 'And some of the most accomplished public figures',
   },
   {
-    label: 'Her practice',
+    label: 'Her journey',
     title: 'Inner healing',
     description: 'Self-exploration and healing, woven into every program',
   },
@@ -311,23 +311,22 @@ export const EXPERT_CARDS: OutcomeItem[] = [
   {
     number: '01',
     title: 'Masterclasses',
-    description:
-      'Guest practitioners across self-healing, leadership, storytelling, mindfulness, and voice.',
+    description: 'Learn from people working in the field.',
   },
   {
     number: '02',
     title: 'Your book',
-    description: 'Work with a book specialist to turn your ideas into a manuscript.',
+    description: 'Work with an expert to turn your ideas into a book.',
   },
   {
     number: '03',
     title: 'Your podcast',
-    description: 'Record and publish with a podcast production specialist.',
+    description: 'Record and publish with an expert.',
   },
   {
     number: '04',
     title: 'Your stages',
-    description: 'Introductions to speaker agencies that book paid and keynote stages.',
+    description: 'We introduce you to agencies that place speakers.',
   },
 ];
 
@@ -435,26 +434,26 @@ export const FAQ_LEFT: FaqItem[] = [
   {
     question: 'Who is the program for?',
     answer:
-      'Accomplished leaders and business owners who have built a strong track record and are ready to build a voice, a name, and an identity to match.',
+      'Accomplished leaders and business owners who have built something real and are ready to build a voice, a name and an identity to match.',
   },
   {
     question: 'How is this different from other programs?',
     answer:
-      'Most programs stop at speaking tactics. We begin with inner work so you express who you are before stepping onto a platform, pairing freedom within with a roadmap to share your voice outside.',
+      'We are not only teaching you to speak. First we help you do the inner work, so you are fully ready to express who you are. We give you freedom within, then help you create impact outside. And we give you a roadmap to take that voice out into the world.',
   },
   {
     question: 'What do I leave with?',
     answer:
-      'A 45-minute signature talk, a memorable message, a framework that belongs to you, and the confidence to deliver it in any room.',
+      'A signature talk, a message people remember, a framework that belongs to you, and the confidence to deliver it in any room.',
   },
   {
     question: 'Is the program live or recorded?',
-    answer: 'Every session is 100% live, and you keep lifetime access to the recordings.',
+    answer: 'It is 100% live. Recordings of every session are also available to you for a lifetime.',
   },
   {
     question: 'How much work do I need to put in?',
     answer:
-      'Each live session runs about 2 hours. Plan another 2 to 3 hours during the week, for 4 to 5 hours a week total.',
+      'Each session is about 2 hours. Beyond that, expect to spend around 2 to 3 hours during the week, so about 4 to 5 hours a week in total.',
   },
 ];
 
@@ -462,33 +461,33 @@ export const FAQ_RIGHT: FaqItem[] = [
   {
     question: 'Do you write my book, produce my podcast or book my stages?',
     answer:
-      'No. We help you curate your message and deliver it. For a book or podcast, you work directly with a specialist. You book stages yourself, or we introduce you to speaker agencies.',
+      'No. The program helps you curate your message and teaches you to deliver it. For a book or a podcast you work with an expert. The stages you find yourself, or we can introduce you to agencies.',
   },
   {
     question: 'Are there costs over and above the program?',
     answer:
-      'Yes. Book writing, editing and publishing, PR, travel, and podcast recording and publishing are separate. You pay those specialists or agencies directly.',
+      'Yes. Book writing, editing and publishing, PR, travel, and podcast recording and publishing are all separate. Their fees depend on the expert or agency and are paid to them directly.',
   },
   {
     question: 'How many masterclasses and experts are involved?',
     answer:
-      'We bring in as many guest practitioners as we can across self-healing, leadership, storytelling, mindfulness, and self-expression and voice.',
+      'As many as we can bring in, across different niches: self-healing, leadership, storytelling, mindfulness, and self-expression and voice.',
   },
   {
     question: 'How many people are in the program?',
-    answer: 'Between 8 and 10 hand-picked leaders. Almas personally interviews every applicant.',
+    answer: 'A small group of 8 to 10, hand-picked and curated. Almas personally interviews each person.',
   },
   {
     question: 'When is the next cohort, and how do I apply?',
     answer:
-      'The cohort starts on 15 January 2027. It is likely the last fully live cohort with Almas, as future cohorts will combine recorded and live sessions.',
+      'The cohort starts on 15 January 2027. It is probably the last fully live cohort with Almas, as future cohorts will be a hybrid of recorded and live sessions.',
   },
 ];
 
 export const INVITATION_PARAGRAPHS = [
-  'Over the years I have worked with accomplished leaders who were looking for something beyond business and beyond their title as a business owner. They wanted a voice that belonged to them.',
-  'Many speaking and personal branding programs focus on marketing and what will sell. Few do the soul work. Through healing and inner work, we free your voice first, then bring that purposeful voice into the world to build thought leadership and lasting impact. When you do that, the shift reaches every area of your life: stronger relationships, better business decisions, and deeper fulfilment.',
-  'This program has brought joy into people’s lives and helped them take their mission into the world. I would love to reach more leaders like you.',
+  'I have had the privilege of working with some of the most accomplished people. Over the years I noticed that they were looking for something more, beyond business and beyond their identity as a business owner. They wanted something that truly belonged to them.',
+  'A lot of public speaking and personal branding programs focus only on marketing and what will sell. Very few do the soul work. With the healing and soul work we do, we free you up, heal and free your voice, and then take that purposeful voice out into the world to create a large impact, an authentic identity and real thought leadership. When you start doing this, the energy reaches every area of your life. Your relationships improve, your business improves, you feel good on the inside, you are happier, and you live a more fulfilled life.',
+  'This program has created so much joy in people’s lives, and it is helping them take their mission and purpose out into the world. I want to reach more people like you.',
 ];
 
 export const CONTACT = {
