@@ -1,4 +1,4 @@
-import type { ComponentType } from 'react';
+import { useEffect, useRef, useState, type ComponentType } from 'react';
 import {
   BookOpen,
   Calendar,
@@ -81,23 +81,69 @@ const INVESTMENT_HIGHLIGHTS = [
 ];
 
 const VIMEO_HERO_SRC =
-  'https://player.vimeo.com/video/1258150710?background=1&autoplay=1&muted=1&loop=1&autopause=0&controls=0&playsinline=1&player_id=0&app_id=58479';
+  'https://player.vimeo.com/video/1258150710?background=1&autoplay=1&muted=1&loop=1&autopause=0&controls=0&playsinline=1&dnt=1&quality=720p&api=1&player_id=hero&app_id=58479';
 
 export function App() {
+  const iframeRef = useRef<HTMLIFrameElement | null>(null);
+  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
+
+  const subscribeToVimeo = () => {
+    const target = iframeRef.current?.contentWindow;
+    if (!target) return;
+    target.postMessage(
+      JSON.stringify({ method: 'addEventListener', value: 'play' }),
+      'https://player.vimeo.com'
+    );
+    target.postMessage(
+      JSON.stringify({ method: 'addEventListener', value: 'timeupdate' }),
+      'https://player.vimeo.com'
+    );
+  };
+
+  useEffect(() => {
+    const handleMessage = (event: MessageEvent) => {
+      if (event.origin !== 'https://player.vimeo.com') return;
+      let payload: { event?: string; data?: { seconds?: number } } | null = null;
+      if (typeof event.data === 'string') {
+        try {
+          payload = JSON.parse(event.data);
+        } catch {
+          return;
+        }
+      } else if (event.data && typeof event.data === 'object') {
+        payload = event.data;
+      }
+      if (!payload) return;
+      if (payload.event === 'ready') {
+        subscribeToVimeo();
+      } else if (
+        payload.event === 'play' ||
+        (payload.event === 'timeupdate' && (payload.data?.seconds ?? 0) > 0.05)
+      ) {
+        setIsVideoPlaying(true);
+      }
+    };
+
+    window.addEventListener('message', handleMessage);
+    return () => window.removeEventListener('message', handleMessage);
+  }, []);
+
   return (
     <div className="page-shell">
       <main>
-        {/* Hero with full-bleed Vimeo background video */}
+        {/* Hero with full-bleed Vimeo background video (poster stays visible until video plays) */}
         <section className="hero">
           <div className="hero-bg" aria-hidden="true">
             <img src={MEDIA.heroSpeaker} alt="" fetchPriority="high" className="hero-poster" />
             <div className="hero-video-wrap">
               <iframe
+                ref={iframeRef}
                 src={VIMEO_HERO_SRC}
                 title="HERO VIDEO-1"
+                onLoad={subscribeToVimeo}
                 allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
-                className="hero-video-frame"
+                className={`hero-video-frame ${isVideoPlaying ? 'is-playing' : ''}`}
                 tabIndex={-1}
               />
             </div>
