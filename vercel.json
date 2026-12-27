@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!assets/|media/|favicon|apple-touch-icon).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
