@@ -24,8 +24,7 @@ import madhulikaSanghviAvatar from '../assets/testimonials/madhulika-sanghvi.jpg
 import amitKhuranaAvatar from '../assets/testimonials/amit-khurana.jpg';
 import seewrajNandlallAvatar from '../assets/testimonials/seewraj-nandlall.jpg';
 
-export const APPLY_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLSe4lqA9VyTSChuH7HzF_9EpbuMtBt8MjDJdMt6p6KDCBud4sg/viewform';
+export const APPLY_URL = 'https://calendly.com/almasvirani11/discovery-call';
 
 export const MEDIA = {
   heroSpeaker,
