@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ComponentType, type MouseEvent } from 'react';
+import type { ComponentType, MouseEvent } from 'react';
 import {
   BookOpen,
   Calendar,
@@ -80,58 +80,11 @@ const INVESTMENT_HIGHLIGHTS = [
   'Personal interview prior to admission',
 ];
 
-const VIMEO_HERO_SRC =
-  'https://player.vimeo.com/video/1258150710?background=1&autoplay=1&muted=1&loop=1&autopause=0&controls=0&playsinline=1&dnt=1&quality=720p&api=1&player_id=hero&app_id=58479';
-
 interface ChangemakerPageProps {
   onNavigate: (path: string) => void;
 }
 
 export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
-  const iframeRef = useRef<HTMLIFrameElement | null>(null);
-  const [isVideoPlaying, setIsVideoPlaying] = useState(false);
-
-  const subscribeToVimeo = () => {
-    const target = iframeRef.current?.contentWindow;
-    if (!target) return;
-    target.postMessage(
-      JSON.stringify({ method: 'addEventListener', value: 'play' }),
-      'https://player.vimeo.com'
-    );
-    target.postMessage(
-      JSON.stringify({ method: 'addEventListener', value: 'timeupdate' }),
-      'https://player.vimeo.com'
-    );
-  };
-
-  useEffect(() => {
-    const handleMessage = (event: MessageEvent) => {
-      if (event.origin !== 'https://player.vimeo.com') return;
-      let payload: { event?: string; data?: { seconds?: number } } | null = null;
-      if (typeof event.data === 'string') {
-        try {
-          payload = JSON.parse(event.data);
-        } catch {
-          return;
-        }
-      } else if (event.data && typeof event.data === 'object') {
-        payload = event.data;
-      }
-      if (!payload) return;
-      if (payload.event === 'ready') {
-        subscribeToVimeo();
-      } else if (
-        payload.event === 'play' ||
-        (payload.event === 'timeupdate' && (payload.data?.seconds ?? 0) > 0.05)
-      ) {
-        setIsVideoPlaying(true);
-      }
-    };
-
-    window.addEventListener('message', handleMessage);
-    return () => window.removeEventListener('message', handleMessage);
-  }, []);
-
   const handleHomeClick = (event: MouseEvent<HTMLAnchorElement>) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) {
       return;
@@ -143,63 +96,60 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
   return (
     <div className="page-shell">
       <main>
-        {/* Hero with full-bleed Vimeo background video (poster stays visible until video plays) */}
-        <section className="hero">
-          <div className="hero-bg" aria-hidden="true">
-            <img src={MEDIA.heroSpeaker} alt="" fetchPriority="high" className="hero-poster" />
-            <div className="hero-video-wrap">
-              <iframe
-                ref={iframeRef}
-                src={VIMEO_HERO_SRC}
-                title="HERO VIDEO-1"
-                onLoad={subscribeToVimeo}
-                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                className={`hero-video-frame ${isVideoPlaying ? 'is-playing' : ''}`}
-                tabIndex={-1}
-              />
+        {/* Original Changemaker Hero layout (scoped .hero-orig — leaves all other sections unchanged) */}
+        <section className="hero-orig">
+          <div className="hero-orig-bg" aria-hidden="true">
+            <div className="hero-orig-kb">
+              <img src={MEDIA.heroSpeaker} alt="" fetchPriority="high" />
             </div>
           </div>
-          <div className="hero-scrim" aria-hidden="true" />
+          <div className="hero-orig-scrim" aria-hidden="true" />
 
-          <header className="site-header">
-            <div className="wrap nav-inner">
-              <a href="/" className="H navt navt-link" onClick={handleHomeClick}>
+          <header className="hero-orig-header">
+            <div className="hero-orig-wrap hero-orig-nav">
+              <a href="/" className="hero-orig-brand" onClick={handleHomeClick}>
                 The Changemaker Program
               </a>
-              <nav className="nav-actions" aria-label="Primary">
-                <span className="T hm">Cohort starts 15 January 2027</span>
+              <div className="hero-orig-nav-right">
+                <span className="hero-orig-date">Cohort starts 15 January 2027</span>
                 <a
-                  className="btn btn-nav"
+                  className="hero-orig-btn"
                   href={APPLY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   Apply to Join
                 </a>
-              </nav>
+              </div>
             </div>
           </header>
 
-          <div className="wrap hero-content">
-            <h1 className="H a2 hero-heading">
+          <div className="hero-orig-wrap hero-orig-content">
+            <div className="hero-orig-eyebrow">A 12-month program for accomplished leaders</div>
+            <h1 className="hero-orig-h1">
               Free your voice.
               <br />
-              <span className="hero-accent">Create your impact.</span>
+              <span className="hero-orig-accent">Create your impact.</span>
             </h1>
-            <p className="T a3 hero-sub">
+            <p className="hero-orig-sub">
               Express who you really are. Take your voice out into the world.
             </p>
-            <div className="a4 hero-ctas">
-              <a className="btn" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
+            <div className="hero-orig-ctas">
+              <a
+                className="hero-orig-btn"
+                href={APPLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 Apply to Join
               </a>
-              <a className="btn o" href="#journey">
+              <a className="hero-orig-btn hero-orig-btn-outline" href="#journey">
                 See the journey
               </a>
             </div>
-            <p className="T a4 hero-lead-meta">A 12-month program for accomplished leaders</p>
           </div>
+
+          <a href="#idea" className="hero-orig-chevron" aria-label="Scroll to the idea" />
         </section>
 
         {/* Smooth seamless marquee ticker with icons */}
