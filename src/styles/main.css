@@ -2658,7 +2658,8 @@ details.q[open] .faq-icon {
   }
   .hero {
     height: auto;
-    min-height: min(82svh, 660px);
+    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     flex-direction: column;
   }
@@ -3098,13 +3099,20 @@ details.q[open] .faq-icon {
 @media (max-width: 760px) {
   .hero-orig {
     height: auto;
-    min-height: 640px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
   }
   .hero-orig-content {
-    padding-top: 120px;
-    padding-bottom: 90px;
+    flex: 1 1 auto;
     height: auto;
-    justify-content: flex-start;
+    padding-top: 108px;
+    padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+    justify-content: center;
+  }
+  .hero-orig-chevron {
+    bottom: calc(28px + env(safe-area-inset-bottom, 0px));
   }
   .hero-orig-h1 {
     font-size: 44px;
