@@ -244,6 +244,12 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
               })}
             </div>
 
+            <Reveal className="section-cta-row section-cta-row--between">
+              <a className="btn" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
+                Apply to Join
+              </a>
+            </Reveal>
+
             <Reveal className="tl-banner">
               <h3 className="H tl-heading">Ready to become a thought leader in your space</h3>
               <div className="g3 tl-grid">
@@ -254,6 +260,12 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
                   </div>
                 ))}
               </div>
+            </Reveal>
+
+            <Reveal className="section-cta-row">
+              <a className="btn k" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
+                Apply to Join
+              </a>
             </Reveal>
           </div>
         </section>
@@ -346,6 +358,12 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
                 );
               })}
             </div>
+
+            <Reveal className="section-cta-row">
+              <a className="btn k" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
+                Apply to Join
+              </a>
+            </Reveal>
           </div>
         </section>
 

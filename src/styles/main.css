@@ -1103,11 +1103,22 @@ a {
 }
 
 .tl-banner {
-  margin-top: var(--space-12);
+  margin-top: 0;
   background: var(--brand-red);
   color: var(--ink-on-dark);
   border-radius: var(--radius-xl);
   padding: var(--pad-banner);
+}
+
+.section-cta-row {
+  margin-top: var(--space-10);
+  display: flex;
+  justify-content: center;
+}
+
+.section-cta-row--between {
+  margin-top: var(--space-10);
+  margin-bottom: var(--space-10);
 }
 
 .tl-heading {
@@ -2714,6 +2725,10 @@ details.q[open] .faq-icon {
   }
   .experts-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .section-cta-row .btn {
+    width: 100%;
+    max-width: 360px;
   }
   .price-row {
     font-size: 48px;

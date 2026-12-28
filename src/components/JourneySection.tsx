@@ -1,5 +1,5 @@
 import { useState, type KeyboardEvent } from 'react';
-import { PHASES } from '../data/programData';
+import { APPLY_URL, PHASES } from '../data/programData';
 import { Reveal } from './Reveal';
 
 export function JourneySection() {
@@ -114,6 +114,12 @@ export function JourneySection() {
             })}
           </div>
         </div>
+
+        <Reveal className="section-cta-row">
+          <a className="btn" href={APPLY_URL} target="_blank" rel="noopener noreferrer">
+            Apply to Join
+          </a>
+        </Reveal>
       </div>
     </section>
   );
