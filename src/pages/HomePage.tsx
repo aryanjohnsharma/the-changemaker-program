@@ -195,7 +195,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <div className="T home-fact-label">live weekly sessions</div>
               </div>
               <div className="home-fact">
-                <div className="H home-fact-num">15 Jan</div>
+                <div className="H home-fact-num">1 Feb</div>
                 <div className="T home-fact-label">2027 cohort begins</div>
               </div>
             </Reveal>

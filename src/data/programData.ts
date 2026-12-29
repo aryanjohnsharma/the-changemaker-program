@@ -480,7 +480,7 @@ export const FAQ_RIGHT: FaqItem[] = [
   {
     question: 'When is the next cohort, and how do I apply?',
     answer:
-      'The cohort starts on 15 January 2027. It is probably the last fully live cohort with Almas, as future cohorts will be a hybrid of recorded and live sessions.',
+      'The cohort starts on 1 February 2027. It is probably the last fully live cohort with Almas, as future cohorts will be a hybrid of recorded and live sessions.',
   },
 ];
 

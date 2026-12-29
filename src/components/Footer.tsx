@@ -186,7 +186,7 @@ export function Footer({ variant = 'changemaker', onNavigate }: FooterProps) {
               </button>
             </div>
           </div>
-          <p className="T footer-cohort-note">Next cohort begins 15 January 2027</p>
+          <p className="T footer-cohort-note">Next cohort begins 1 February 2027</p>
         </div>
       </div>
 

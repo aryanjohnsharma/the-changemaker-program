@@ -111,7 +111,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
                 The Changemaker Program
               </a>
               <div className="hero-orig-nav-right">
-                <span className="hero-orig-date">Cohort starts 15 January 2027</span>
+                <span className="hero-orig-date">Cohort starts 1 February 2027</span>
                 <a
                   className="hero-orig-btn"
                   href={APPLY_URL}
@@ -380,7 +380,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
           <div className="wrap g2 apply-inner">
             <div>
               <Reveal>
-                <h2 className="H apply-heading">Join the January 2027 cohort.</h2>
+                <h2 className="H apply-heading">Join the February 2027 cohort.</h2>
               </Reveal>
               <Reveal>
                 <p className="T apply-copy">
@@ -400,7 +400,7 @@ export function ChangemakerPage({ onNavigate }: ChangemakerPageProps) {
                 <div className="T investment-label">Your investment</div>
                 <span className="T investment-chip">
                   <Calendar size={14} strokeWidth={2.25} aria-hidden="true" />
-                  <span>Starts 15 Jan 2027</span>
+                  <span>Starts 1 Feb 2027</span>
                 </span>
               </div>
 

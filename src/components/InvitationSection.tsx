@@ -27,7 +27,7 @@ export function InvitationSection() {
             <p className="T invitation-lead">
               I believe every person has an inherent voice, and that voice can impact the world. I
               struggled to find my own, and it gives me immense joy to help others find theirs. If
-              this is your time, I would love to have you with us on 15 January.
+              this is your time, I would love to have you with us on 1 February.
             </p>
             {INVITATION_PARAGRAPHS.map((paragraph, idx) => (
               <p key={idx} className="T invitation-para">
@@ -56,7 +56,7 @@ export function InvitationSection() {
               Apply to Join
               <ArrowUpRight size={17} strokeWidth={2.5} aria-hidden="true" />
             </a>
-            <span className="T invitation-date-note">Cohort begins 15 January 2027</span>
+            <span className="T invitation-date-note">Cohort begins 1 February 2027</span>
           </Reveal>
         </div>
       </div>
